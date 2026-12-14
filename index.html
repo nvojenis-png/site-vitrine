@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathanaël Vojenis — Guitariste classique · Cours de guitare à Vichy et en ligne</title>
+<meta name="description" content="Nathanaël Vojenis, guitariste classique à Vichy : cours de guitare à domicile et en visio pour enfants et adultes, récitals, entretien et réparation de guitares. Premier cours d'essai offert.">
+<meta name="theme-color" content="#1B2A41">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nathanaël Vojenis — Guitariste classique">
+<meta property="og:description" content="Un instrument exigeant, à votre portée. Cours, récitals et atelier, à Vichy et en ligne.">
+<meta property="og:image" content="photos/og.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/bodoni-moda-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nathanaël Vojenis","jobTitle":"Guitariste classique et professeur de guitare","telephone":"+33781409413","email":"nvojenis@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Vichy","postalCode":"03200","addressCountry":"FR"},"knowsLanguage":["fr","en"],"sameAs":["https://www.instagram.com/nathguitare/","https://www.tiktok.com/@nathguitare"]}
+</script>
+<style>
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/bodoni-moda-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/jost-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format("woff2")}
+:root{--bg:#F6F2EA;--ink:#1B2A41;--soft:#56627A;--line:#DED6C7;--paper:#FBF8F2;--night:#1B2A41;--deep:#142033;--ivory:#F3EDE3;--gold:#C8A46B;--bronze:#8C6A3A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+b,strong{font-weight:500}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:18px}
+h3{font-size:24px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:62ch}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,20px)}
+.wrap{max-width:1180px;margin:0 auto}
+.kicker{font-size:12px;font-weight:400;letter-spacing:.26em;text-transform:uppercase;color:var(--bronze);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border-radius:0;font:400 15px Jost,sans-serif;letter-spacing:.04em;text-decoration:none;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;transition:background .2s,color .2s}
+.btn.fill{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dark .btn:hover{background:var(--ivory);color:var(--night);border-color:var(--ivory)}
+.dark{background:var(--night);color:var(--ivory)}
+.dark .kicker{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:var(--ivory)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,20px);max-width:none}
+.mark{font-family:"Bodoni Moda",serif;font-size:21px;white-space:nowrap;text-decoration:none;margin-right:auto;line-height:1}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:14px;letter-spacing:.06em;opacity:.8;padding:8px 0;display:inline-block}
+nav ul a:hover{opacity:1}
+.lang{border:1px solid rgba(243,237,227,.35);color:var(--ivory);background:none;font:400 13px Jost,sans-serif;letter-spacing:.1em;min-height:40px;min-width:52px;cursor:pointer}
+.call{display:none;text-decoration:none;font-size:14px;border:1px solid var(--gold);color:var(--gold);padding:8px 14px;min-height:40px;align-items:center}
+@media(max-width:900px){nav ul{display:none}.call{display:inline-flex}}
+
+.hero{padding-top:clamp(36px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(80vh,680px)}
+.hero h1{font-size:clamp(46px,6.6vw,86px);line-height:.98;letter-spacing:-.01em}
+.sig{font:italic 400 clamp(24px,2.8vw,34px)/1.2 "Bodoni Moda",serif;margin:18px 0 0;max-width:22ch;color:var(--gold)}
+.hero .sub{font-size:clamp(17px,1.7vw,19px);opacity:.82;margin:22px 0 30px;max-width:40ch}
+.doors{display:flex;flex-wrap:wrap;gap:12px}
+.heroimg{margin:0;width:100%;max-width:470px;justify-self:end;position:relative}
+.heroimg::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);opacity:.55}
+.heroimg img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.heroimg{max-width:330px;justify-self:center;order:-1}}
+
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.pillars div{padding:26px 22px 8px 0}
+.pillars div+div{border-left:1px solid var(--line);padding-left:22px}
+.pillars b{font:400 28px "Bodoni Moda",serif;display:block;margin-bottom:6px}
+.pillars p{color:var(--soft);font-size:16px}
+@media(max-width:760px){.pillars{grid-template-columns:1fr 1fr}.pillars div:nth-child(3){border-left:0;padding-left:0}.pillars div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:440px){.pillars{grid-template-columns:1fr}.pillars div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}}
+
+#cours{background:var(--paper);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,88px);align-items:start}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.lead{font-size:19px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;padding:22px 0;border-top:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);font:400 38px/1 "Bodoni Moda",serif;color:var(--bronze);grid-row:span 2}
+.steps h3{font-size:23px;margin:0}
+.steps p{margin:0;color:var(--soft)}
+.formats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0 6px}
+.formats div{padding:14px 14px 14px 0}
+.formats div+div{border-left:1px solid var(--line);padding-left:16px}
+.formats b{font:400 23px "Bodoni Moda",serif;display:block;line-height:1.15}
+.formats span{font-size:15px;color:var(--soft)}
+.for{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px;padding:0;list-style:none}
+.for li{border:1px solid var(--line);padding:6px 12px;font-size:15px}
+.perks{margin:0 0 26px;padding:16px 18px;border-left:2px solid var(--gold);background:var(--bg)}
+.perks p{margin:0;font-size:16px}
+.perks p+p{margin-top:6px}
+
+.prog{list-style:none;margin:0;padding:0;border-top:1px solid rgba(243,237,227,.2)}
+.prog li{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid rgba(243,237,227,.2)}
+.prog i{font:italic 400 22px "Bodoni Moda",serif}
+.prog span{opacity:.65;white-space:nowrap;font-size:15px}
+.venues{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 28px;padding:0;list-style:none;opacity:.85;font-size:16px}
+.venues li::before{content:"—";margin-right:8px;color:var(--gold)}
+.muted{opacity:.7;font-size:15px;margin-top:16px}
+
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{margin:0}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border:1px solid var(--ink);background:none;color:var(--ink);font-size:18px;cursor:pointer}
+.arrows button:hover{background:var(--ink);color:var(--bg)}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.shot{flex:0 0 clamp(240px,30%,340px);scroll-snap-align:start;margin:0}
+.ph{aspect-ratio:4/5;background:#142033;position:relative;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.shot figcaption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;font-size:15px}
+.shot figcaption span{color:var(--soft)}
+
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:10px}
+.svc div{padding:26px 24px 10px 0}
+.svc div+div{border-left:1px solid var(--line);padding-left:24px}
+.svc p{color:var(--soft)}
+@media(max-width:760px){.svc{grid-template-columns:1fr}.svc div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}}
+.gal{margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;padding:clamp(26px,4vw,44px)}
+.gal h3{font-size:clamp(32px,4vw,44px)}
+.gal p{opacity:.78;margin:0}
+.seal{width:110px;height:110px}
+@media(max-width:600px){.gal{grid-template-columns:1fr}.seal{order:-1;width:80px;height:80px}}
+
+#contenus{background:var(--paper);border-block:1px solid var(--line)}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.links>*{display:flex;align-items:center;gap:16px;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-height:76px}
+.links>*:nth-child(odd){border-right:1px solid var(--line);padding-right:20px}
+.links>*:nth-child(even){padding-left:20px}
+.links svg{flex:none;width:26px;height:26px}
+.links b{font:400 23px "Bodoni Moda",serif;display:block;line-height:1.15}
+.links span{font-size:15px;color:var(--soft)}
+.links a:hover b{color:var(--bronze)}
+.links .soon{opacity:.55}
+.arrow{margin-left:auto;font-size:20px;color:var(--bronze)}
+@media(max-width:600px){.links{grid-template-columns:1fr}.links>*:nth-child(odd){border-right:0;padding-right:4px}.links>*:nth-child(even){padding-left:4px}}
+
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,88px);align-items:start}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.portrait{margin:0 0 28px}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:50% 30%}
+.quote{font:italic 400 clamp(26px,3.2vw,38px)/1.2 "Bodoni Moda",serif;margin:0;border-top:1px solid var(--ink);padding-top:20px}
+.facts{list-style:none;margin:22px 0 0;padding:0}
+.facts li{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.facts li span:first-child{color:var(--soft)}
+
+.reach{display:grid;gap:0;border-top:1px solid rgba(243,237,227,.2);margin:22px 0 0}
+.reach a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid rgba(243,237,227,.2);text-decoration:none}
+.reach a span:first-child{font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.65}
+.reach a b{font:400 clamp(22px,2.6vw,30px) "Bodoni Moda",serif;word-break:break-word}
+.reach a:hover b{color:var(--gold)}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;letter-spacing:.04em;opacity:.9}
+input,textarea,select{font:300 17px Jost,sans-serif;padding:12px 0;border:0;border-bottom:1px solid rgba(243,237,227,.35);background:transparent;color:var(--ivory);min-height:46px;width:100%;border-radius:0}
+select option{color:#1B2A41}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-bottom-color:var(--gold);outline:none}
+.formnote{font-size:14px;opacity:.6;margin:0}
+
+footer{background:var(--deep);color:var(--ivory);padding:30px max(5vw,20px)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;font-size:14px;opacity:.75}
+footer details{flex-basis:100%;margin-top:6px}
+footer summary{cursor:pointer;width:max-content}
+footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigation principale"><div class="wrap">
+  <a class="mark" href="#accueil">Nathanaël Vojenis</a>
+  <ul>
+    <li><a href="#cours" data-en="Lessons">Cours</a></li>
+    <li><a href="#recitals" data-en="Recitals">Récitals</a></li>
+    <li><a href="#scene" data-en="Gallery">En concert</a></li>
+    <li><a href="#atelier" data-en="Workshop">Atelier</a></li>
+    <li><a href="#apropos" data-en="About">À propos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="call" href="tel:+33781409413" data-en="Call">Appeler</a>
+  <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+</div></nav>
+
+<header class="hero band dark" id="accueil"><div class="wrap">
+  <div>
+    <p class="kicker" data-en="Classical guitarist · Teacher · Vichy &amp; online">Guitariste classique · Professeur · Vichy et en ligne</p>
+    <h1>Nathanaël Vojenis</h1>
+    <p class="sig" data-en="Classical guitar, made clear.">Un instrument exigeant, à votre portée.</p>
+    <p class="sub" data-en="I perform it on stage, pass it on in lessons, and care for every instrument that comes through my workshop.">Je l'interprète sur scène, je la transmets en cours et je prends soin de chaque instrument qui passe par mon atelier.</p>
+    <div class="doors">
+      <a class="btn fill" href="#cours" data-en="Take lessons">Prendre des cours</a>
+      <a class="btn" href="#recitals" data-en="Book a recital">Organiser un récital</a>
+    </div>
+  </div>
+  <figure class="heroimg"><img src="photos/hero.jpg" alt="Nathanaël Vojenis en récital, seul sous les projecteurs" width="1120" height="1400" fetchpriority="high"></figure>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2 data-en="One instrument, four ways in.">Un instrument, quatre façons de le vivre.</h2>
+  <div class="pillars">
+    <div><b data-en="Play">Jouer</b><p data-en="Recitals and repertoire, from Bach to Tárrega.">Récitals et répertoire, de Bach à Tárrega.</p></div>
+    <div><b data-en="Teach">Transmettre</b><p data-en="Private lessons, at home and online, and videos.">Cours particuliers, à domicile et en ligne, et vidéos.</p></div>
+    <div><b data-en="Craft">Façonner</b><p data-en="Set-ups, repairs and handmade objects.">Réglages, réparations et objets faits main.</p></div>
+    <div><b data-en="Select">Sélectionner</b><p data-en="Chosen classical guitars, ready to play.">Des guitares classiques choisies, prêtes à jouer.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="cours"><div class="wrap split">
+  <div>
+    <p class="kicker" data-en="Private lessons">Cours particuliers</p>
+    <h2 data-en="Lessons built around you.">Des cours construits autour de vous.</h2>
+    <p class="lead" data-en="Children from age 7, teenagers and adults, all levels, in French or in English.">Enfants dès 7 ans, adolescents et adultes, tous niveaux, en français ou en anglais.</p>
+    <div class="formats">
+      <div><b data-en="At home">À domicile</b><span data-en="Vichy and surroundings">Vichy et alentours</span></div>
+      <div><b data-en="Online">En visio</b><span data-en="Wherever you are">Où que vous soyez</span></div>
+    </div>
+    <ul class="for">
+      <li data-en="Classical guitar">Guitare classique</li><li data-en="Music theory">Solfège et formation musicale</li><li data-en="Conservatoire exam prep">Préparation aux examens</li><li data-en="Getting back to it">Reprise</li>
+    </ul>
+    <div class="perks">
+      <p data-en="<b>First trial lesson free.</b>"><b>Premier cours d'essai offert.</b></p>
+      <p data-en="In France, home lessons qualify for a 50% tax credit.">Les cours à domicile ouvrent droit à un crédit d'impôt de 50 %.</p>
+    </div>
+    <a class="btn fill" href="#contact" data-sujet="Cours de guitare" data-en="Book my trial lesson">Réserver mon cours d'essai</a>
+  </div>
+  <ol class="steps">
+    <li><h3 data-en="We talk first">On fait connaissance</h3><p data-en="Your level, your music, your goals. No test, just a conversation.">Votre niveau, vos envies, vos objectifs. Pas de test, une discussion.</p></li>
+    <li><h3 data-en="A plan that fits">Un parcours sur mesure</h3><p data-en="Technique, reading and pieces you actually want to play, at your pace.">Technique, lecture et morceaux que vous avez vraiment envie de jouer, à votre rythme.</p></li>
+    <li><h3 data-en="You play, early">Vous jouez, vite</h3><p data-en="A real piece in the first weeks, and a clear next step after every lesson.">Un vrai morceau dès les premières semaines, et une étape claire après chaque cours.</p></li>
+  </ol>
+</div></section>
+
+<section class="band dark" id="recitals"><div class="wrap split">
+  <div>
+    <p class="kicker" data-en="Recitals">Récitals</p>
+    <h2 data-en="A recital, made for the room.">Un récital, pensé pour le lieu.</h2>
+    <p class="lead" style="opacity:.85" data-en="A solo classical guitar programme adapted to the venue and the audience, with a few words before each piece.">Un programme de guitare seule, adapté au lieu et au public, avec quelques mots avant chaque œuvre.</p>
+    <ul class="venues"><li data-en="Churches &amp; chapels">Églises et chapelles</li><li data-en="Festivals">Festivals</li><li data-en="Gallery openings">Vernissages</li><li data-en="Private events">Événements privés</li><li data-en="Weddings">Mariages</li></ul>
+    <a class="btn" href="#contact" data-sujet="Concert ou récital" data-en="Plan a recital">Organiser un récital</a>
+  </div>
+  <div>
+    <h3 data-en="From the repertoire">Extraits du répertoire</h3>
+    <ul class="prog">
+      <li><i>Fugue, Sonate n° 1 BWV 1001</i><span>J.-S. Bach</span></li>
+      <li><i>Malagueña</i><span>F. Tárrega</span></li>
+    </ul>
+    <p class="muted" data-en="Programme built with you, from the Renaissance to today.">Programme construit avec vous, de la Renaissance à aujourd'hui.</p>
+  </div>
+</div></section>
+
+<section class="band" id="scene"><div class="wrap">
+  <div class="head">
+    <div><p class="kicker" data-en="On stage">Sur scène</p><h2 data-en="In concert.">En concert.</h2></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="Photo précédente">←</button><button type="button" id="next" aria-label="Photo suivante">→</button></div>
+  </div>
+  <div class="shots" id="shots" tabindex="0" aria-label="Galerie photo de concerts"></div>
+</div></section>
+
+<section class="band" id="atelier" style="padding-top:0"><div class="wrap">
+  <p class="kicker" data-en="The workshop">L'atelier</p>
+  <h2 data-en="Every guitar deserves a good set-up.">Chaque guitare mérite d'être bien réglée.</h2>
+  <div class="svc">
+    <div><h3 data-en="Care &amp; set-up">Entretien et réglage</h3><p data-en="New strings, action, saddle and nut. Your guitar plays easier and sounds better.">Cordes, hauteur, sillet et chevalet. Votre guitare devient plus facile à jouer et sonne mieux.</p></div>
+    <div><h3 data-en="Repairs">Réparation</h3><p data-en="Repairs and restorations, quoted before any work.">Réparations et restaurations, avec un devis avant toute intervention.</p></div>
+    <div><h3 data-en="Rental">Location</h3><p data-en="A study guitar by the month, to try before you buy.">Une guitare d'étude au mois, pour essayer avant d'acheter.</p></div>
+  </div>
+  <div class="gal dark">
+    <div>
+      <p class="kicker" data-en="Opening soon">Bientôt</p>
+      <h3>Rosace Gallery</h3>
+      <p data-en="A curated gallery of classical guitars, chosen, restored and set up by Nathanaël.">Une galerie de guitares classiques sélectionnées, restaurées et réglées par Nathanaël.</p>
+    </div>
+    <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#C8A46B"><circle cx="60" cy="60" r="56" stroke-opacity=".4"/><circle cx="60" cy="60" r="46" stroke-width="7" stroke-dasharray="1.5 3"/><circle cx="60" cy="60" r="38"/></g><circle cx="60" cy="60" r="32" fill="#142033"/></svg>
+  </div>
+</div></section>
+
+<section class="band" id="contenus"><div class="wrap split">
+  <div>
+    <p class="kicker" data-en="Watch">Contenus</p>
+    <h2 data-en="Classical guitar, made clear.">La guitare classique, en clair.</h2>
+    <p class="lead" data-en="Pieces with the score on screen, quick technique tips, and the behind-the-scenes of a musician's life.">Des morceaux avec la partition à l'écran, des astuces techniques en moins d'une minute et les coulisses d'une vie de musicien.</p>
+  </div>
+  <div class="links">
+    <a href="https://www.instagram.com/nathguitare/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><div><b>Instagram</b><span>@nathguitare</span></div><span class="arrow">↗</span></a>
+    <a href="https://www.tiktok.com/@nathguitare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 3c.4 2.6 2 4.2 4.5 4.4v3.1c-1.7 0-3.2-.5-4.5-1.4v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.2a2.5 2.5 0 1 0 1.6 2.3V3H15z"/></svg><div><b>TikTok</b><span>@nathguitare</span></div><span class="arrow">↗</span></a>
+    <div class="soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15.2V8.8l5.2 3.2-5.2 3.2z"/></svg><div><b>YouTube</b><span data-en="Soon">Bientôt</span></div></div>
+    <div class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg><div><b>Podcast</b><span data-en="Soon">Bientôt</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="apropos"><div class="wrap about">
+  <div>
+    <p class="kicker" data-en="About">À propos</p>
+    <figure class="portrait"><img src="photos/apropos.jpg" alt="Portrait de Nathanaël Vojenis à la guitare" loading="lazy" width="1295" height="1400"></figure>
+    <p class="quote" data-en="“In lessons as on stage, I'm after the same thing: an honest sound, and a hand that never forces.”">« En cours comme sur scène, je cherche la même chose : un son juste, et une main qui ne force pas. »</p>
+  </div>
+  <div>
+    <h2 data-en="Nathanaël, classical guitarist">Nathanaël, guitariste classique</h2>
+    <p class="lead" data-en="Trained at the Vichy conservatoire, where I'm in the pre-professional cycle, I have been teaching for two years: privately, at home and online, and at a music school near Vichy.">Formé au conservatoire de Vichy, où je suis en cycle d'orientation professionnelle, j'enseigne depuis deux ans : en cours particuliers, à domicile et en ligne, et dans une école de musique près de Vichy.</p>
+    <p data-en="Alongside teaching and performing, I restore and set up classical guitars, and share the instrument online in French and English as nathguitare.">En parallèle de la scène et de l'enseignement, je restaure et règle des guitares classiques, et je partage l'instrument en ligne, en français et en anglais, sous le nom nathguitare.</p>
+    <ul class="facts">
+      <li><span data-en="Based in">Basé à</span><span>Vichy, Auvergne</span></li>
+      <li><span data-en="Languages">Langues</span><span data-en="French, English">Français, anglais</span></li>
+      <li><span data-en="Training">Formation</span><span data-en="Vichy conservatoire, DEM cycle">Conservatoire de Vichy, cycle DEM</span></li>
+      <li><span data-en="Teaching">Enseignement</span><span data-en="Since 2024">Depuis 2024</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band dark" id="contact"><div class="wrap split">
+  <div>
+    <p class="kicker">Contact</p>
+    <h2 data-en="Let's talk.">Parlons-en.</h2>
+    <p class="lead" style="opacity:.85" data-en="A lesson, a recital, a guitar to repair or to find: call, text or write to me.">Un cours, un récital, une guitare à réparer ou à trouver : appelez, écrivez-moi par SMS ou par e-mail.</p>
+    <div class="reach">
+      <a href="tel:+33781409413"><span data-en="Phone">Téléphone</span><b>07 81 40 94 13</b></a>
+      <a href="mailto:nvojenis@gmail.com"><span>E-mail</span><b>nvojenis@gmail.com</b></a>
+      <a href="https://www.instagram.com/nathguitare/" target="_blank" rel="noopener"><span>Instagram</span><b>@nathguitare</b></a>
+    </div>
+  </div>
+  <form id="f">
+    <label><span data-en="Your name">Votre nom</span><input id="nom" autocomplete="name" required></label>
+    <label><span data-en="Subject">Votre demande</span>
+      <select id="sujet"><option value="Cours de guitare">Cours de guitare</option><option value="Concert ou récital">Concert ou récital</option><option value="Atelier">Entretien, réparation ou location</option><option value="Autre">Autre</option></select>
+    </label>
+    <label><span>Message</span><textarea id="msg" required></textarea></label>
+    <div><button class="btn fill" type="submit" data-en="Send by email">Envoyer par e-mail</button></div>
+    <p class="formnote" data-en="Opens your email app with the message ready to send.">Ouvre votre messagerie avec le message prêt à partir.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© <span id="y"></span> Nathanaël Vojenis · nathguitare</span>
+  <span data-en="Classical guitar · Lessons · Recitals · Workshop">Guitare classique · Cours · Récitals · Atelier</span>
+  <details><summary data-en="Legal notice">Mentions légales</summary>
+    <p id="legal">Éditeur : Nathanaël Vojenis, entrepreneur individuel (micro-entreprise), Vichy (03200). Téléphone : 07 81 40 94 13. E-mail : nvojenis@gmail.com.<span id="siret"></span> Hébergement : GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle.</p>
+  </details>
+</div></footer>
+
+<script>
+{
+  const SIRET=''; // à renseigner, ex. '123 456 789 00012'
+  if(SIRET)document.getElementById('siret').textContent=' SIRET : '+SIRET+'.';
+  document.getElementById('y').textContent=new Date().getFullYear();
+  const html=document.documentElement,btn=document.getElementById('lang');
+  const els=[...document.querySelectorAll('[data-en]')];
+  els.forEach(e=>e.dataset.fr=e.innerHTML);
+  const opts={'Cours de guitare':'Guitar lessons','Concert ou récital':'Concert or recital','Atelier':'Care, repair or rental','Autre':'Other'};
+  const sel=document.getElementById('sujet');
+  [...sel.options].forEach(o=>o.dataset.fr=o.textContent);
+  let lang='fr';
+  const shots=[
+    {img:'photos/scene-chemise.jpg',fr:'Récital',en:'Recital',sfr:'Sur scène',sen:'On stage'},
+    {img:'photos/scene-projecteur.jpg',fr:'Sous les projecteurs',en:'In the spotlight',sfr:'Salle de spectacle',sen:'Concert hall'},
+    {img:'photos/eglise-lumiere.jpg',fr:'Concert en église',en:'Church concert',sfr:'Musique de chambre',sen:'Chamber music'},
+    {img:'photos/scene-concentration.jpg',fr:'Concentration',en:'Focus',sfr:'Sur scène',sen:'On stage'},
+    {img:'photos/salon.jpg',fr:'Audition',en:'Recital',sfr:'Auditorium',sen:'Auditorium'},
+    {img:'photos/estrade.jpg',fr:'En public',en:'Live',sfr:'Récital',sen:'Recital'}
+  ];
+  const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  const shotBox=document.getElementById('shots');
+  const render=()=>{shotBox.innerHTML=shots.map(x=>'<figure class="shot"><div class="ph"><img src="'+esc(x.img)+'" alt="Nathanaël Vojenis — '+esc(x[lang])+'" loading="lazy"></div><figcaption><b>'+esc(x[lang])+'</b><span>'+esc(lang==='en'?x.sen:x.sfr)+'</span></figcaption></figure>').join('')};
+  render();
+  const step=d=>{const w=shotBox.querySelector('.shot');if(w)shotBox.scrollBy({left:d*(w.offsetWidth+16),behavior:'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  shotBox.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+  function setLang(l){
+    lang=l;html.lang=l;
+    els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.fr);
+    [...sel.options].forEach(o=>o.textContent=l==='en'?opts[o.value]:o.dataset.fr);
+    render();
+    btn.textContent=l==='en'?'FR':'EN';
+    btn.setAttribute('aria-label',l==='en'?'Passer en français':'Switch to English');
+    try{localStorage.setItem('ng-lang',l)}catch(e){}
+  }
+  btn.addEventListener('click',()=>setLang(lang==='fr'?'en':'fr'));
+  try{if(localStorage.getItem('ng-lang')==='en')setLang('en')}catch(e){}
+  document.querySelectorAll('[data-sujet]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.sujet}));
+  document.getElementById('f').addEventListener('submit',e=>{
+    e.preventDefault();
+    const nom=document.getElementById('nom').value.trim(),msg=document.getElementById('msg').value.trim();
+    if(!nom||!msg)return;
+    const s=sel.options[sel.selectedIndex].textContent;
+    const body=(lang==='en'?'Hello Nathanaël,\n\n':'Bonjour Nathanaël,\n\n')+msg+'\n\n'+nom;
+    location.href='mailto:nvojenis@gmail.com?subject='+encodeURIComponent(s+' — '+nom)+'&body='+encodeURIComponent(body);
+  });
+}
+</script>
+</body>
+</html>
