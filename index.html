@@ -54,8 +54,7 @@ nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;font-size:14px;letter-spacing:.06em;opacity:.8;padding:8px 0;display:inline-block}
 nav ul a:hover{opacity:1}
 .lang{border:1px solid rgba(243,237,227,.35);color:var(--ivory);background:none;font:400 13px Jost,sans-serif;letter-spacing:.1em;min-height:40px;min-width:52px;cursor:pointer}
-.call{display:none;text-decoration:none;font-size:14px;border:1px solid var(--gold);color:var(--gold);padding:8px 14px;min-height:40px;align-items:center}
-@media(max-width:900px){nav ul{display:none}.call{display:inline-flex}}
+@media(max-width:900px){nav ul{display:none}}
 
 .hero{padding-top:clamp(36px,6vw,80px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(80vh,680px)}
@@ -181,7 +180,6 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     <li><a href="#apropos" data-en="About">À propos</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a class="call" href="tel:+33781409413" data-en="Call">Appeler</a>
   <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
 </div></nav>
 
@@ -296,7 +294,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   <div>
     <p class="kicker" data-en="About">À propos</p>
     <figure class="portrait"><img src="photos/apropos.jpg" alt="Portrait de Nathanaël Vojenis à la guitare" loading="lazy" width="1295" height="1400"></figure>
-    <p class="quote" data-en="“In lessons as on stage, I'm after the same thing: an honest sound, and a hand that never forces.”">« En cours comme sur scène, je cherche la même chose : un son juste, et une main qui ne force pas. »</p>
+    <p class="quote" data-en="“In lessons as on stage, I'm after the same thing: sharing my passion.”">« En cours comme sur scène, je cherche la même chose : transmettre ma passion. »</p>
   </div>
   <div>
     <h2 data-en="Nathanaël, classical guitarist">Nathanaël, guitariste classique</h2>
@@ -319,7 +317,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     <div class="reach">
       <a href="tel:+33781409413"><span data-en="Phone">Téléphone</span><b>07 81 40 94 13</b></a>
       <a href="mailto:nvojenis@gmail.com"><span>E-mail</span><b>nvojenis@gmail.com</b></a>
-      <a href="https://www.instagram.com/nathguitare/" target="_blank" rel="noopener"><span>Instagram</span><b>@nathguitare</b></a>
+      <a href="#contenus"><span data-en="Social media">Réseaux sociaux</span><b>@nathguitare</b></a>
     </div>
   </div>
   <form id="f">
