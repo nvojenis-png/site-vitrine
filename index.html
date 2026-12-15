@@ -184,7 +184,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   <ul>
     <li><a href="#cours" data-en="Lessons">Cours</a></li>
     <li><a href="#recitals" data-en="Recitals">Récitals</a></li>
-    <li><a href="#scene" data-en="Gallery">En concert</a></li>
+    <li><a href="#scene" data-en="Gallery">Galerie</a></li>
     <li><a href="#atelier" data-en="Workshop">Atelier</a></li>
     <li><a href="#apropos" data-en="About">À propos</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -256,7 +256,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
       <li><button class="play" type="button" data-src="audio/fugue-bwv-1001.mp3" aria-label="Écouter un extrait : Fugue, Sonate n° 1 BWV 1001" data-label-fr="Écouter un extrait : Fugue, Sonate n° 1 BWV 1001" data-label-en="Play an excerpt: Fugue, Sonate n° 1 BWV 1001"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="Baroque">Baroque</small><i>Fugue, Sonate n° 1 BWV 1001</i></div><span>J.-S. Bach</span><div class="bar"><b></b></div></li>
       <li><button class="play" type="button" data-src="audio/sor-variations-mozart.mp3" aria-label="Écouter un extrait : Variations sur un thème de Mozart, op. 9" data-label-fr="Écouter un extrait : Variations sur un thème de Mozart, op. 9" data-label-en="Play an excerpt: Variations sur un thème de Mozart, op. 9"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="Classical">Classique</small><i>Variations sur un thème de Mozart, op. 9</i></div><span>F. Sor</span><div class="bar"><b></b></div></li>
       <li><button class="play" type="button" data-src="audio/recuerdos.mp3" aria-label="Écouter un extrait : Recuerdos de la Alhambra" data-label-fr="Écouter un extrait : Recuerdos de la Alhambra" data-label-en="Play an excerpt: Recuerdos de la Alhambra"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="Romantic">Romantique</small><i>Recuerdos de la Alhambra</i></div><span>F. Tárrega</span><div class="bar"><b></b></div></li>
-      <li><div class="play none" aria-hidden="true"></div><div><small data-en="Spanish Romantic">Romantique espagnol</small><i>Asturias</i></div><span>I. Albéniz</span></li>
+      <li><div class="play none" aria-hidden="true"></div><div><small data-en="Romantic">Romantique</small><i>Asturias</i></div><span>I. Albéniz</span></li>
       <li><button class="play" type="button" data-src="audio/etude-1.mp3" aria-label="Écouter un extrait : Étude n° 1" data-label-fr="Écouter un extrait : Étude n° 1" data-label-en="Play an excerpt: Étude n° 1"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="20th century">XXᵉ siècle</small><i>Étude n° 1</i></div><span>H. Villa-Lobos</span><div class="bar"><b></b></div></li>
       <li><button class="play" type="button" data-src="audio/castelnuovo-concerto.mp3" aria-label="Écouter un extrait : Concerto en ré majeur, 1er mouvement" data-label-fr="Écouter un extrait : Concerto en ré majeur, 1er mouvement" data-label-en="Play an excerpt: Concerto en ré majeur, 1er mouvement"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="20th century">XXᵉ siècle</small><i>Concerto en ré majeur, 1er mouvement</i></div><span>M. Castelnuovo-Tedesco</span><div class="bar"><b></b></div></li>
       <li><button class="play" type="button" data-src="audio/merry-go-round.mp3" aria-label="Écouter un extrait : Merry-Go-Round of Life" data-label-fr="Écouter un extrait : Merry-Go-Round of Life" data-label-en="Play an excerpt: Merry-Go-Round of Life"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="Film music">Musique de film</small><i>Merry-Go-Round of Life</i></div><span>J. Hisaishi</span><div class="bar"><b></b></div></li>
@@ -268,10 +268,10 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
 
 <section class="band" id="scene"><div class="wrap">
   <div class="head">
-    <div><p class="kicker" data-en="On stage">Sur scène</p><h2 data-en="In concert.">En concert.</h2></div>
+    <div><p class="kicker" data-en="Performances">Performances</p><h2 data-en="Photo gallery.">Galerie photo.</h2></div>
     <div class="arrows"><button type="button" id="prev" aria-label="Photo précédente">←</button><button type="button" id="next" aria-label="Photo suivante">→</button></div>
   </div>
-  <div class="shots" id="shots" tabindex="0" aria-label="Galerie photo de concerts"></div>
+  <div class="shots" id="shots" tabindex="0" aria-label="Galerie photo de performances"></div>
 </div></section>
 
 <section class="band" id="atelier" style="padding-top:0"><div class="wrap">
@@ -367,17 +367,10 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   const sel=document.getElementById('sujet');
   [...sel.options].forEach(o=>o.dataset.fr=o.textContent);
   let lang='fr';
-  const shots=[
-    {img:'photos/scene-chemise.jpg',fr:'Récital',en:'Recital',sfr:'Sur scène',sen:'On stage'},
-    {img:'photos/scene-projecteur.jpg',fr:'Sous les projecteurs',en:'In the spotlight',sfr:'Salle de spectacle',sen:'Concert hall'},
-    {img:'photos/eglise-lumiere.jpg',fr:'Concert en église',en:'Church concert',sfr:'Musique de chambre',sen:'Chamber music'},
-    {img:'photos/scene-concentration.jpg',fr:'Concentration',en:'Focus',sfr:'Sur scène',sen:'On stage'},
-    {img:'photos/salon.jpg',fr:'Audition',en:'Recital',sfr:'Auditorium',sen:'Auditorium'},
-    {img:'photos/estrade.jpg',fr:'En public',en:'Live',sfr:'Récital',sen:'Recital'}
-  ];
+  const shots=['photos/scene-chemise.jpg','photos/scene-projecteur.jpg','photos/eglise-lumiere.jpg','photos/scene-concentration.jpg','photos/salon.jpg','photos/estrade.jpg'];
   const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
   const shotBox=document.getElementById('shots');
-  const render=()=>{shotBox.innerHTML=shots.map(x=>'<figure class="shot"><div class="ph"><img src="'+esc(x.img)+'" alt="Nathanaël Vojenis — '+esc(x[lang])+'" loading="lazy"></div><figcaption><b>'+esc(x[lang])+'</b><span>'+esc(lang==='en'?x.sen:x.sfr)+'</span></figcaption></figure>').join('')};
+  const render=()=>{shotBox.innerHTML=shots.map((x,i)=>'<figure class="shot"><div class="ph"><img src="'+esc(x)+'" alt="'+(lang==='en'?'Nathanaël Vojenis in performance, photo ':'Nathanaël Vojenis en performance, photo ')+(i+1)+'" loading="lazy"></div></figure>').join('')};
   render();
   const step=d=>{const w=shotBox.querySelector('.shot');if(w)shotBox.scrollBy({left:d*(w.offsetWidth+16),behavior:'smooth'})};
   document.getElementById('prev').addEventListener('click',()=>step(-1));
