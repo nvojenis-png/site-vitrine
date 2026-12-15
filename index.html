@@ -96,9 +96,18 @@ nav ul a:hover{opacity:1}
 .perks p+p{margin-top:6px}
 
 .prog{list-style:none;margin:0;padding:0;border-top:1px solid rgba(243,237,227,.2)}
-.prog li{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid rgba(243,237,227,.2)}
-.prog i{font:italic 400 22px "Bodoni Moda",serif}
-.prog span{opacity:.65;white-space:nowrap;font-size:15px}
+.prog li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:4px 16px;padding:14px 0;border-bottom:1px solid rgba(243,237,227,.2)}
+.prog small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);opacity:.9}
+.prog i{font:italic 400 21px/1.2 "Bodoni Moda",serif;display:block}
+.prog li>span{opacity:.65;font-size:15px;text-align:right}
+.play{width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,237,227,.5);background:none;color:var(--ivory);cursor:pointer;display:grid;place-items:center;padding:0}
+.play.none{border-color:transparent;cursor:default}
+.play svg{width:14px;height:14px}
+.play:hover,.prog li.on .play{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.prog .bar{grid-column:2/4;height:2px;background:rgba(243,237,227,.15);display:none}
+.prog .bar b{display:block;height:100%;width:0;background:var(--gold)}
+.prog li.on .bar{display:block}
+@media(max-width:440px){.prog li{grid-template-columns:44px minmax(0,1fr)}.prog li>span{grid-column:2;text-align:left}}
 .venues{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 28px;padding:0;list-style:none;opacity:.85;font-size:16px}
 .venues li::before{content:"—";margin-right:8px;color:var(--gold)}
 .muted{opacity:.7;font-size:15px;margin-top:16px}
@@ -200,7 +209,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
 <section class="band"><div class="wrap">
   <h2 data-en="One instrument, four ways in.">Un instrument, quatre façons de le vivre.</h2>
   <div class="pillars">
-    <div><b data-en="Play">Jouer</b><p data-en="Recitals and repertoire, from Bach to Tárrega.">Récitals et répertoire, de Bach à Tárrega.</p></div>
+    <div><b data-en="Play">Jouer</b><p data-en="Recitals and repertoire, from Dowland to Villa-Lobos.">Récitals et répertoire, de Dowland à Villa-Lobos.</p></div>
     <div><b data-en="Teach">Transmettre</b><p data-en="Private lessons, at home and online, and videos.">Cours particuliers, à domicile et en ligne, et vidéos.</p></div>
     <div><b data-en="Craft">Façonner</b><p data-en="Set-ups, repairs and handmade objects.">Réglages, réparations et objets faits main.</p></div>
     <div><b data-en="Select">Sélectionner</b><p data-en="Chosen classical guitars, ready to play.">Des guitares classiques choisies, prêtes à jouer.</p></div>
@@ -241,11 +250,18 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     <a class="btn" href="#contact" data-sujet="Concert ou récital" data-en="Plan a recital">Organiser un récital</a>
   </div>
   <div>
-    <h3 data-en="From the repertoire">Extraits du répertoire</h3>
+    <h3 data-en="From the repertoire" style="margin-bottom:14px">Extraits du répertoire</h3>
     <ul class="prog">
-      <li><i>Fugue, Sonate n° 1 BWV 1001</i><span>J.-S. Bach</span></li>
-      <li><i>Malagueña</i><span>F. Tárrega</span></li>
+      <li><div class="play none" aria-hidden="true"></div><div><small data-en="Renaissance">Renaissance</small><i>Lachrimae Pavan</i></div><span>J. Dowland</span></li>
+      <li><div class="play none" aria-hidden="true"></div><div><small data-en="Baroque">Baroque</small><i>Fugue, Sonate n° 1 BWV 1001</i></div><span>J.-S. Bach</span></li>
+      <li><div class="play none" aria-hidden="true"></div><div><small data-en="Classical">Classique</small><i>Variations sur un thème de Mozart, op. 9</i></div><span>F. Sor</span></li>
+      <li><button class="play" type="button" data-src="audio/recuerdos.mp3" aria-label="Écouter un extrait : Recuerdos de la Alhambra" data-label-fr="Écouter un extrait : Recuerdos de la Alhambra" data-label-en="Play an excerpt: Recuerdos de la Alhambra"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="Romantic">Romantique</small><i>Recuerdos de la Alhambra</i></div><span>F. Tárrega</span><div class="bar"><b></b></div></li>
+      <li><div class="play none" aria-hidden="true"></div><div><small data-en="Spanish Romantic">Romantique espagnol</small><i>Asturias</i></div><span>I. Albéniz</span></li>
+      <li><button class="play" type="button" data-src="audio/etude-1.mp3" aria-label="Écouter un extrait : Étude n° 1" data-label-fr="Écouter un extrait : Étude n° 1" data-label-en="Play an excerpt: Étude n° 1"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="20th century">XXᵉ siècle</small><i>Étude n° 1</i></div><span>H. Villa-Lobos</span><div class="bar"><b></b></div></li>
+      <li><div class="play none" aria-hidden="true"></div><div><small data-en="20th century">XXᵉ siècle</small><i>Concerto en ré majeur, 1er mouvement</i></div><span>M. Castelnuovo-Tedesco</span></li>
+      <li><button class="play" type="button" data-src="audio/merry-go-round.mp3" aria-label="Écouter un extrait : Merry-Go-Round of Life" data-label-fr="Écouter un extrait : Merry-Go-Round of Life" data-label-en="Play an excerpt: Merry-Go-Round of Life"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button><div><small data-en="Film music">Musique de film</small><i>Merry-Go-Round of Life</i></div><span>J. Hisaishi</span><div class="bar"><b></b></div></li>
     </ul>
+    <p class="muted" data-en="Excerpts from my videos on Instagram and TikTok.">▶ Extraits tirés de mes vidéos Instagram et TikTok.</p>
     <p class="muted" data-en="Programme built with you, from the Renaissance to today.">Programme construit avec vous, de la Renaissance à aujourd'hui.</p>
   </div>
 </div></section>
@@ -335,13 +351,13 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   <span>© <span id="y"></span> Nathanaël Vojenis · nathguitare</span>
   <span data-en="Classical guitar · Lessons · Recitals · Workshop">Guitare classique · Cours · Récitals · Atelier</span>
   <details><summary data-en="Legal notice">Mentions légales</summary>
-    <p id="legal">Éditeur : Nathanaël Vojenis, entrepreneur individuel (micro-entreprise), Vichy (03200). Téléphone : 07 81 40 94 13. E-mail : nvojenis@gmail.com.<span id="siret"></span> Hébergement : GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle.</p>
+    <p id="legal">Éditeur : Nathanaël Vojenis, entrepreneur individuel (micro-entreprise), Saint-Étienne-de-Vicq (03300). Téléphone : 07 81 40 94 13. E-mail : nvojenis@gmail.com.<span id="siret"></span> Hébergement : GitHub Pages, GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle.</p>
   </details>
 </div></footer>
 
 <script>
 {
-  const SIRET=''; // à renseigner, ex. '123 456 789 00012'
+  const SIRET='993 652 080 00017';
   if(SIRET)document.getElementById('siret').textContent=' SIRET : '+SIRET+'.';
   document.getElementById('y').textContent=new Date().getFullYear();
   const html=document.documentElement,btn=document.getElementById('lang');
@@ -371,6 +387,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     lang=l;html.lang=l;
     els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.fr);
     [...sel.options].forEach(o=>o.textContent=l==='en'?opts[o.value]:o.dataset.fr);
+    document.querySelectorAll('.play[data-src]').forEach(b=>b.setAttribute('aria-label',l==='en'?b.dataset.labelEn:b.dataset.labelFr));
     render();
     btn.textContent=l==='en'?'FR':'EN';
     btn.setAttribute('aria-label',l==='en'?'Passer en français':'Switch to English');
@@ -378,6 +395,17 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   }
   btn.addEventListener('click',()=>setLang(lang==='fr'?'en':'fr'));
   try{if(localStorage.getItem('ng-lang')==='en')setLang('en')}catch(e){}
+  const audio=new Audio();audio.preload='none';let curLi=null;
+  const pI='<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>',sI='<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg>';
+  const stop=()=>{if(curLi){curLi.classList.remove('on');curLi.querySelector('.play').innerHTML=pI;curLi.querySelector('.bar b').style.width='0'}curLi=null};
+  document.querySelectorAll('.play[data-src]').forEach(b=>b.addEventListener('click',()=>{
+    const li=b.closest('li');
+    if(curLi===li){if(audio.paused){audio.play();li.classList.add('on');b.innerHTML=sI}else{audio.pause();li.classList.remove('on');b.innerHTML=pI}return}
+    stop();audio.src=b.dataset.src;curLi=li;
+    audio.play().then(()=>{li.classList.add('on');b.innerHTML=sI}).catch(()=>stop());
+  }));
+  audio.addEventListener('timeupdate',()=>{if(curLi&&audio.duration)curLi.querySelector('.bar b').style.width=(audio.currentTime/audio.duration*100)+'%'});
+  audio.addEventListener('ended',stop);
   document.querySelectorAll('[data-sujet]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.sujet}));
   document.getElementById('f').addEventListener('submit',e=>{
     e.preventDefault();
