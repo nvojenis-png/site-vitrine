@@ -51,6 +51,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .rv.img{transform:scale(1.035);transition-duration:1.4s}
 .btn.rv{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1),background .2s,color .2s,border-color .2s}
 .play.rv,.reach a.rv{transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv:not(.in){transition-duration:.6s}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
@@ -144,7 +145,22 @@ nav ul a:hover{opacity:1}
 .seal{width:110px;height:110px}
 @media(max-width:600px){.gal{grid-template-columns:1fr}.seal{order:-1;width:80px;height:80px}}
 
-#contenus{background:var(--paper);border-block:1px solid var(--line)}
+#actualites{background:var(--paper);border-block:1px solid var(--line)}
+.news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,88px);margin-top:clamp(24px,3vw,40px)}
+@media(max-width:760px){.news{grid-template-columns:1fr}}
+.nh{font:400 13px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);margin:0 0 16px}
+.nl{margin:-4px 0 18px}
+.ev{display:grid;grid-template-columns:84px minmax(0,1fr);gap:22px;align-items:center;background:var(--night);color:var(--ivory);padding:22px 24px}
+.ev+.ev{margin-top:12px}
+.ev .d{text-align:center;border-right:1px solid rgba(200,164,107,.45);padding-right:20px}
+.ev .d b{display:block;font:400 44px/1 "Bodoni Moda",serif}
+.ev .d span{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.ev small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.ev h4{font:400 26px/1.15 "Bodoni Moda",serif;margin:6px 0 2px}
+.ev p{margin:0;opacity:.85}
+.ev a{display:inline-block;margin-top:12px;font-size:14px;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(200,164,107,.5)}
+.ev a:hover{border-color:var(--gold)}
+.noev{padding:22px 0;border-top:1px solid var(--line);color:var(--soft)}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
 .links>*{display:flex;align-items:center;gap:16px;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-height:76px}
 .links>*:nth-child(odd){border-right:1px solid var(--line);padding-right:20px}
@@ -195,6 +211,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     <li><a href="#recitals" data-en="Recitals">Récitals</a></li>
     <li><a href="#scene" data-en="Gallery">Galerie</a></li>
     <li><a href="#atelier" data-en="Lutherie">Lutherie</a></li>
+    <li><a href="#actualites" data-en="News">Actualités</a></li>
     <li><a href="#apropos" data-en="About">À propos</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -291,17 +308,24 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   </div>
 </div></section>
 
-<section class="band" id="contenus"><div class="wrap split">
-  <div>
-    <p class="kicker" data-en="Watch">Contenus</p>
-    <h2 data-en="Classical guitar, made clear.">La guitare classique, en clair.</h2>
-    <p class="lead" data-en="Pieces with the score on screen, quick technique tips, and the behind-the-scenes of a musician's life.">Des morceaux avec la partition à l'écran, des astuces techniques en moins d'une minute et les coulisses d'une vie de musicien.</p>
-  </div>
+<section class="band" id="actualites"><div class="wrap">
+  <p class="kicker" data-en="News">Actualités</p>
+  <h2 data-en="Coming up.">À l'affiche.</h2>
+  <div class="news">
+    <div>
+      <h3 class="nh" data-en="Next dates">Prochains rendez-vous</h3>
+      <div id="events"></div>
+    </div>
+    <div id="contenus">
+      <h3 class="nh" data-en="Follow along">Sur les réseaux</h3>
+      <p class="muted nl" data-en="Pieces with the score on screen, technique tips in under a minute, and life behind the scenes.">Des morceaux avec la partition à l'écran, des astuces techniques en moins d'une minute et les coulisses d'une vie de musicien.</p>
   <div class="links">
-    <a href="https://www.instagram.com/nathguitare/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><div><b>Instagram</b><span>@nathguitare</span></div><span class="arrow">↗</span></a>
-    <a href="https://www.tiktok.com/@nathguitare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 3c.4 2.6 2 4.2 4.5 4.4v3.1c-1.7 0-3.2-.5-4.5-1.4v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.2a2.5 2.5 0 1 0 1.6 2.3V3H15z"/></svg><div><b>TikTok</b><span>@nathguitare</span></div><span class="arrow">↗</span></a>
-    <div class="soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15.2V8.8l5.2 3.2-5.2 3.2z"/></svg><div><b>YouTube</b><span data-en="Soon">Bientôt</span></div></div>
-    <div class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg><div><b>Podcast</b><span data-en="Soon">Bientôt</span></div></div>
+      <a href="https://www.instagram.com/nathguitare/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><div><b>Instagram</b><span>@nathguitare</span></div><span class="arrow">↗</span></a>
+      <a href="https://www.tiktok.com/@nathguitare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 3c.4 2.6 2 4.2 4.5 4.4v3.1c-1.7 0-3.2-.5-4.5-1.4v6.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.2a2.5 2.5 0 1 0 1.6 2.3V3H15z"/></svg><div><b>TikTok</b><span>@nathguitare</span></div><span class="arrow">↗</span></a>
+      <div class="soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15.2V8.8l5.2 3.2-5.2 3.2z"/></svg><div><b>YouTube</b><span data-en="Soon">Bientôt</span></div></div>
+      <div class="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg><div><b>Podcast</b><span data-en="Soon">Bientôt</span></div></div>
+    </div>
+    </div>
   </div>
 </div></section>
 
@@ -369,6 +393,23 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   const shotBox=document.getElementById('shots');
   const render=()=>{shotBox.innerHTML=shots.map((x,i)=>'<figure class="shot"><div class="ph"><img src="'+esc(x)+'" alt="'+(lang==='en'?'Nathanaël Vojenis in performance, photo ':'Nathanaël Vojenis en performance, photo ')+(i+1)+'" loading="lazy"></div></figure>').join('')};
   render();
+
+  // Actualités : prochains rendez-vous (les dates passées disparaissent d'elles-mêmes)
+  const events=[
+    {start:'2026-12-19T16:30',fr:{t:'Audition',l:'Médiathèque de Saint-Yorre'},en:{t:'Student recital',l:'Saint-Yorre media library'}}
+  ];
+  const evBox=document.getElementById('events');
+  const ics=e=>{const d=e.start.replace(/[-:]/g,'')+'00';return 'data:text/calendar;charset=utf-8,'+encodeURIComponent('BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//nathguitare//FR\r\nBEGIN:VEVENT\r\nUID:'+d+'@nathguitare.com\r\nDTSTAMP:'+d+'\r\nDTSTART;TZID=Europe/Paris:'+d+'\r\nDURATION:PT1H30M\r\nSUMMARY:'+e.fr.t+' — Nathanaël Vojenis\r\nLOCATION:'+e.fr.l+'\r\nEND:VEVENT\r\nEND:VCALENDAR')};
+  const renderEvents=()=>{
+    const now=new Date(),loc=lang==='en'?'en-GB':'fr-FR';
+    const up=events.filter(e=>new Date(e.start)>new Date(now-3*3600e3)).sort((a,b)=>a.start<b.start?-1:1);
+    evBox.innerHTML=up.length?up.map(e=>{const d=new Date(e.start),x=e[lang]||e.fr;
+      const wd=d.toLocaleDateString(loc,{weekday:'long'}),mo=d.toLocaleDateString(loc,{month:'short'}).replace('.','');
+      const hr=lang==='en'?d.toLocaleTimeString('en-GB',{hour:'numeric',minute:'2-digit'}):d.getHours()+' h '+String(d.getMinutes()).padStart(2,'0');
+      return '<article class="ev"><div class="d"><b>'+d.getDate()+'</b><span>'+esc(mo)+'</span></div><div><small>'+esc(wd)+' · '+esc(hr)+'</small><h4>'+esc(x.t)+'</h4><p>'+esc(x.l)+'</p><a href="'+ics(e)+'" download="nathguitare-'+e.start.slice(0,10)+'.ics">'+(lang==='en'?'Add to my calendar':'Ajouter à mon agenda')+'</a></div></article>'}).join('')
+      :'<p class="noev">'+(lang==='en'?'New dates coming soon. Follow along on social media.':'Prochaines dates bientôt annoncées. Suivez l\'actualité sur les réseaux.')+'</p>';
+  };
+  renderEvents();
   const step=d=>{const w=shotBox.querySelector('.shot');if(w)shotBox.scrollBy({left:d*(w.offsetWidth+16),behavior:'smooth'})};
   document.getElementById('prev').addEventListener('click',()=>step(-1));
   document.getElementById('next').addEventListener('click',()=>step(1));
@@ -378,7 +419,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.fr);
     [...sel.options].forEach(o=>o.textContent=l==='en'?opts[o.value]:o.dataset.fr);
     document.querySelectorAll('.play[data-src]').forEach(b=>b.setAttribute('aria-label',l==='en'?b.dataset.labelEn:b.dataset.labelFr));
-    render();
+    render();renderEvents();
     btn.textContent=l==='en'?'FR':'EN';
     btn.setAttribute('aria-label',l==='en'?'Passer en français':'Switch to English');
     try{localStorage.setItem('ng-lang',l)}catch(e){}
@@ -409,7 +450,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
 
   // Apparitions au défilement (et disparition inverse en remontant)
   if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const sel='.kicker,h1,.sig,.sub,.doors,h2,.lead,.formats,.for,.perks,.steps li,.venues,.prog li,.muted,.shots,.arrows,.svc>div,.gal,.links>*,.portrait,.quote,.facts li,.reach a,form,.heroimg,.btn,#recitals h3';
+    const sel='.kicker,h1,.sig,.sub,.doors,h2,.lead,.formats,.for,.perks,.steps li,.venues,.prog li,.muted,.shots,.arrows,.svc>div,.gal,.links>*,.portrait,.quote,.facts li,.reach a,form,.heroimg,.btn,#recitals h3,.nh,.ev,.noev';
     const io=new IntersectionObserver(es=>{
       let k=0;
       es.sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top).forEach(e=>{
@@ -417,7 +458,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
         if(e.isIntersecting){const d=Math.min(k++*70,420);el.style.transitionDelay=d+'ms';el.classList.add('in');clearTimeout(el._t);el._t=setTimeout(()=>{el.style.transitionDelay=''},d+1500)}
         else if(e.boundingClientRect.top>0){el.style.transitionDelay='0ms';el.classList.remove('in')}
       });
-    },{threshold:0,rootMargin:'0px 0px -5% 0px'});
+    },{threshold:0,rootMargin:'0px 0px -14% 0px'});
     document.querySelectorAll('header.hero,section.band').forEach(sec=>{
       const all=[...sec.querySelectorAll(sel)];
       all.filter(el=>!all.some(o=>o!==el&&o.contains(el))).forEach(el=>{el.classList.add('rv');if(el.matches('.heroimg,.portrait,.shots'))el.classList.add('img');io.observe(el)});
