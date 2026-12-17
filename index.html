@@ -407,7 +407,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   // Apparitions au défilement
   if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
     const sel='.kicker,h1,.sig,.sub,.doors,h2,.lead,.formats,.for,.perks,.steps li,.venues,.prog li,.muted,.shots,.arrows,.svc>div,.gal,.links>*,.portrait,.quote,.facts li,.reach a,form,.heroimg,.btn,#recitals h3';
-    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -5% 0px'});
     document.querySelectorAll('header.hero,section.band').forEach(sec=>{
       const all=[...sec.querySelectorAll(sel)];
       const items=all.filter(el=>!all.some(o=>o!==el&&o.contains(el)));
