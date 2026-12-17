@@ -362,7 +362,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   const sel=document.getElementById('sujet');
   [...sel.options].forEach(o=>o.dataset.fr=o.textContent);
   let lang='fr';
-  const shots=['photos/scene-chemise.jpg','photos/scene-projecteur.jpg','photos/eglise-lumiere.jpg','photos/hero.jpg','photos/salon.jpg','photos/estrade.jpg'];
+  const shots=['photos/scene-chemise.jpg','photos/scene-projecteur.jpg','photos/eglise-lumiere.jpg','photos/salon.jpg','photos/estrade.jpg'];
   const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
   const shotBox=document.getElementById('shots');
   const render=()=>{shotBox.innerHTML=shots.map((x,i)=>'<figure class="shot"><div class="ph"><img src="'+esc(x)+'" alt="'+(lang==='en'?'Nathanaël Vojenis in performance, photo ':'Nathanaël Vojenis en performance, photo ')+(i+1)+'" loading="lazy"></div></figure>').join('')};
