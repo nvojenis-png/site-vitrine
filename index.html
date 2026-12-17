@@ -414,7 +414,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
       let k=0;
       es.sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top).forEach(e=>{
         const el=e.target;
-        if(e.isIntersecting){el.style.transitionDelay=Math.min(k++*70,420)+'ms';el.classList.add('in')}
+        if(e.isIntersecting){const d=Math.min(k++*70,420);el.style.transitionDelay=d+'ms';el.classList.add('in');clearTimeout(el._t);el._t=setTimeout(()=>{el.style.transitionDelay=''},d+1500)}
         else if(e.boundingClientRect.top>0){el.style.transitionDelay='0ms';el.classList.remove('in')}
       });
     },{threshold:0,rootMargin:'0px 0px -5% 0px'});
