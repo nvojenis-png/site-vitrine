@@ -47,11 +47,15 @@ a{color:inherit}
 .dark .kicker{color:var(--gold)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.img{transform:scale(1.035);transition-duration:1.4s}
+.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(8px);color:var(--ivory)}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,20px);max-width:none}
-.mark{font-family:"Bodoni Moda",serif;font-size:21px;white-space:nowrap;text-decoration:none;margin-right:auto;line-height:1}
+.mark{display:inline-flex;align-items:center;gap:9px;font-family:"Bodoni Moda",serif;font-size:22px;letter-spacing:.04em;text-decoration:none;margin-right:auto;line-height:1;padding:6px 0}
+.mark i{width:1px;height:22px;background:var(--gold);transform:rotate(20deg);opacity:.9}
 nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;font-size:14px;letter-spacing:.06em;opacity:.8;padding:8px 0;display:inline-block}
 nav ul a:hover{opacity:1}
@@ -182,7 +186,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
 <body>
 
 <nav aria-label="Navigation principale"><div class="wrap">
-  <a class="mark" href="#accueil">Nathanaël Vojenis</a>
+  <a class="mark" href="#accueil" aria-label="Nathanaël Vojenis, retour en haut"><span>N</span><i></i><span>V</span></a>
   <ul>
     <li><a href="#cours" data-en="Lessons">Cours</a></li>
     <li><a href="#recitals" data-en="Recitals">Récitals</a></li>
@@ -306,7 +310,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   </div>
   <div>
     <h2 data-en="Nathanaël, classical guitarist">Nathanaël, guitariste classique</h2>
-    <p class="lead" data-en="Currently in the pre-professional cycle at the Vichy conservatoire, I teach private lessons and at a music school, and perform in recital.">Actuellement en cycle d'orientation professionnelle au conservatoire de Vichy, j'enseigne en cours particuliers et en école de musique, et je me produis en récital.</p>
+    <p class="lead" data-en="Currently in the cycle preparing for the national diploma of music studies (DNEM) at the Vichy conservatoire, I teach private lessons and at a music school, and perform in recital.">Actuellement en cycle préparatoire au diplôme national d'études musicales au conservatoire de Vichy, j'enseigne en cours particuliers et en école de musique, et je me produis en récital.</p>
     <p data-en="I am also passionate about lutherie, and share the instrument on social media as nathguitare.">Passionné de lutherie, je partage aussi l'instrument sur les réseaux sous le nom nathguitare.</p>
     <ul class="facts">
       <li><span data-en="Languages">Langues</span><span data-en="French, English">Français, anglais</span></li>
@@ -399,6 +403,17 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
     location.href='mailto:contact@nathguitare.com?subject='+encodeURIComponent(s+' — '+nom)+'&body='+encodeURIComponent(body);
   });
 }
+
+  // Apparitions au défilement
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const sel='.kicker,h1,.sig,.sub,.doors,h2,.lead,.formats,.for,.perks,.steps li,.venues,.prog li,.muted,.shots,.arrows,.svc>div,.gal,.links>*,.portrait,.quote,.facts li,.reach a,form,.heroimg,.btn,#recitals h3';
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    document.querySelectorAll('header.hero,section.band').forEach(sec=>{
+      const all=[...sec.querySelectorAll(sel)];
+      const items=all.filter(el=>!all.some(o=>o!==el&&o.contains(el)));
+      items.forEach((el,i)=>{el.classList.add('rv');if(el.matches('.heroimg,.portrait,.shots'))el.classList.add('img');el.style.transitionDelay=Math.min(i*70,560)+'ms';el.addEventListener('transitionend',ev=>{if(ev.propertyName==='opacity'){el.classList.remove('rv','img','in');el.style.transitionDelay=''}},{once:false});io.observe(el)});
+    });
+  }
 </script>
 </body>
 </html>
