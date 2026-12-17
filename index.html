@@ -62,16 +62,17 @@ nav ul a:hover{opacity:1}
 .lang{border:1px solid rgba(243,237,227,.35);color:var(--ivory);background:none;font:400 13px Jost,sans-serif;letter-spacing:.1em;min-height:40px;min-width:52px;cursor:pointer}
 @media(max-width:900px){nav ul{display:none}}
 
-.hero{padding-top:clamp(36px,6vw,80px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(80vh,680px)}
+.hero{position:relative;overflow:hidden;padding-top:clamp(36px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(86vh,760px)}
+.hero .wrap>div{position:relative;z-index:1}
 .hero h1{font-size:clamp(46px,6.6vw,86px);line-height:.98;letter-spacing:-.01em}
 .sig{font:italic 400 clamp(24px,2.8vw,34px)/1.2 "Bodoni Moda",serif;margin:18px 0 0;max-width:22ch;color:var(--gold)}
 .hero .sub{font-size:clamp(17px,1.7vw,19px);opacity:.82;margin:22px 0 30px;max-width:40ch}
 .doors{display:flex;flex-wrap:wrap;gap:12px}
-.heroimg{margin:0;width:100%;max-width:470px;justify-self:end;position:relative}
-.heroimg::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);opacity:.55}
-.heroimg img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.heroimg{max-width:330px;justify-self:center;order:-1}}
+.heroimg{position:absolute;top:0;right:0;bottom:0;width:52%;margin:0}
+.heroimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%;filter:brightness(.82) contrast(1.08) saturate(.9)}
+.heroimg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(31,58,47,.7) 14%,rgba(31,58,47,0) 42%),linear-gradient(0deg,rgba(19,38,32,.75),rgba(19,38,32,0) 40%),rgba(31,58,47,.18)}
+@media(max-width:760px){.hero{padding-top:0}.hero .wrap{grid-template-columns:1fr;min-height:0}.heroimg{position:relative;order:-1;width:auto;height:62vh;min-height:380px;margin:0 calc(-1*max(5vw,20px)) -40px}.heroimg::after{background:linear-gradient(0deg,var(--night) 0%,rgba(31,58,47,.6) 22%,rgba(31,58,47,0) 50%),rgba(31,58,47,.15)}}
 
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
 .pillars div{padding:26px 22px 8px 0}
@@ -209,7 +210,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
       <a class="btn" href="#recitals" data-en="Book a recital">Organiser un récital</a>
     </div>
   </div>
-  <figure class="heroimg"><img src="photos/hero.jpg" alt="Nathanaël Vojenis en récital, seul sous les projecteurs" width="1120" height="1400" fetchpriority="high"></figure>
+  <figure class="heroimg"><img src="photos/scene-concentration.jpg" alt="Nathanaël Vojenis à la guitare, en concert" width="766" height="1400" fetchpriority="high"></figure>
 </div></header>
 
 <section class="band" id="cours"><div class="wrap split">
@@ -361,7 +362,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
   const sel=document.getElementById('sujet');
   [...sel.options].forEach(o=>o.dataset.fr=o.textContent);
   let lang='fr';
-  const shots=['photos/scene-chemise.jpg','photos/scene-projecteur.jpg','photos/eglise-lumiere.jpg','photos/scene-concentration.jpg','photos/salon.jpg','photos/estrade.jpg'];
+  const shots=['photos/scene-chemise.jpg','photos/scene-projecteur.jpg','photos/eglise-lumiere.jpg','photos/hero.jpg','photos/salon.jpg','photos/estrade.jpg'];
   const esc=x=>String(x).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
   const shotBox=document.getElementById('shots');
   const render=()=>{shotBox.innerHTML=shots.map((x,i)=>'<figure class="shot"><div class="ph"><img src="'+esc(x)+'" alt="'+(lang==='en'?'Nathanaël Vojenis in performance, photo ':'Nathanaël Vojenis en performance, photo ')+(i+1)+'" loading="lazy"></div></figure>').join('')};
