@@ -72,10 +72,10 @@ nav ul a:hover{opacity:1}
 .sig{font:italic 400 clamp(24px,2.8vw,34px)/1.2 "Bodoni Moda",serif;margin:18px 0 0;max-width:22ch;color:var(--gold)}
 .hero .sub{font-size:clamp(17px,1.7vw,19px);opacity:.82;margin:22px 0 30px;max-width:40ch}
 .doors{display:flex;flex-wrap:wrap;gap:12px}
-.heroimg{position:absolute;top:0;right:0;bottom:0;width:auto;aspect-ratio:.72;max-width:56%;margin:0}
-.heroimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:brightness(.9) contrast(1.06) saturate(.92)}
-.heroimg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(31,58,47,.88) 5%,rgba(31,58,47,.6) 11%,rgba(31,58,47,.32) 18%,rgba(31,58,47,.12) 26%,rgba(31,58,47,0) 34%),linear-gradient(0deg,rgba(19,38,32,.7),rgba(19,38,32,0) 22%),rgba(31,58,47,.1)}
-@media(max-width:760px){.hero{padding-top:0}.hero .wrap{grid-template-columns:1fr;min-height:0}.heroimg{position:relative;order:-1;width:auto;max-width:none;aspect-ratio:auto;height:62vh;min-height:380px;margin:0 calc(-1*max(5vw,20px)) -40px}.heroimg::after{background:linear-gradient(0deg,var(--night) 0%,rgba(31,58,47,.6) 22%,rgba(31,58,47,0) 50%),rgba(31,58,47,.15)}}
+.heroimg{position:absolute;top:0;right:0;bottom:0;width:50%;margin:0}
+.heroimg img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(.9) contrast(1.06) saturate(.92)}
+.heroimg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(31,58,47,.9) 8%,rgba(31,58,47,.62) 16%,rgba(31,58,47,.3) 24%,rgba(31,58,47,.1) 31%,rgba(31,58,47,0) 37%),linear-gradient(0deg,rgba(19,38,32,.7),rgba(19,38,32,0) 22%),rgba(31,58,47,.1)}
+@media(max-width:760px){.hero{padding-top:0}.hero .wrap{grid-template-columns:1fr;min-height:0}.heroimg{position:relative;order:-1;width:auto;height:62vh;min-height:380px;margin:0 calc(-1*max(5vw,20px)) -40px}.heroimg img{object-position:80% 40%}.heroimg::after{background:linear-gradient(0deg,var(--night) 0%,rgba(31,58,47,.6) 22%,rgba(31,58,47,0) 50%),rgba(31,58,47,.15)}}
 
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
 .pillars div{padding:26px 22px 8px 0}
@@ -229,7 +229,7 @@ footer details p{font-size:14px;max-width:80ch;margin:10px 0 0}
       <a class="btn" href="#recitals" data-en="Book a recital">Organiser un récital</a>
     </div>
   </div>
-  <figure class="heroimg"><img src="photos/ouverture.jpg" alt="Nathanaël Vojenis à la guitare, en concert" width="766" height="1400" fetchpriority="high"></figure>
+  <figure class="heroimg"><img src="photos/ouverture-large.jpg" alt="Nathanaël Vojenis à la guitare, en concert" width="766" height="1400" fetchpriority="high"></figure>
 </div></header>
 
 <section class="band" id="cours"><div class="wrap split">
