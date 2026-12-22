@@ -120,6 +120,13 @@ nav ul a:hover{opacity:1}
 .gal .lead{opacity:.85;margin-bottom:24px}
 .seal{width:clamp(150px,20vw,230px);height:auto}
 @media(max-width:600px){.gal{grid-template-columns:1fr}.seal{order:-1;width:110px}}
+.gal+.gal{margin-top:16px}
+.gal.light{background:var(--paper);border:1px solid var(--line)}
+
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(28px,6vw,88px)}
+.duo div{border-top:1px solid var(--line);padding:26px 0}
+.duo h3{font-size:28px;margin-bottom:10px}
+.duo p{color:var(--soft);margin:0}
 
 #actualites{background:var(--paper);border-block:1px solid var(--line)}
 .news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,88px);margin-top:clamp(24px,3vw,40px)}
